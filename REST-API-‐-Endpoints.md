@@ -92,13 +92,8 @@ php artisan make:request
 
 <br>
 
-Then in the request file, you have to provide the properties the request should contains, as well as the validation logic for it. Furthermore, you can indicate here how the authentication should be handled.
+Then in the request file, you have to provide the properties the request should contains, as well as the validation logic for it. Furthermore, you can indicate here how the authentication should be handled. Though this is not strictly necessary, you can let the auth middleware handle it. This is more suited to role based authentication.
 ```php
-public function authorize(): bool
-{
-    return auth()->check();
-}
-
 public function rules(): array
 {
     return [
@@ -106,7 +101,6 @@ public function rules(): array
     ];
 }
 ```
-Should you not want authorization, the authorize function should return false.
 
 <br>
 
