@@ -61,7 +61,7 @@ php artisan migrate
 <br>
 
 # Request and Response Types
-# Response
+## Response
 Sometimes you want to change how data is displayed to the user, or just want to hide the Eloquence models. In Laravel you can use a JsonResource for this. Use the command below to create one.
 
 ```
@@ -84,7 +84,7 @@ public function toArray(Request $request): array
 
 <br>
 
-# Request
+## Request
 When the user proved input, it should be validated. While this is something that can be done in the controller itself. It's more elegant to have a seperate file handle this. Furthermore, this will also automatically generate documentation with Scramble.
 ```
 php artisan make:request
